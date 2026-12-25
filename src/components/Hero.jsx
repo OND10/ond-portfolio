@@ -102,7 +102,12 @@ const Hero = () => {
           dir={isArabic ? "rtl" : "ltr"}
           className="mt-2 flex flex-col sm:flex-row justify-center md:justify-start gap-3 w-full md:w-auto"
         >
-          <a href="#contact" className="w-full sm:w-auto">
+          <a
+            href="https://wa.me/967779136337"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto"
+          >
             <motion.button
               whileHover={{ scale: 1.05, rotate: 2 }}
               whileTap={{ scale: 0.95 }}

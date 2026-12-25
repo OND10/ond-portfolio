@@ -130,7 +130,6 @@ export const getExperiences = (lang) => [
     company_name: "RTS (Real-Time Solutions)",
     icon: rts,
     iconBg: "#383E56",
-    date: lang === "ar" ? "مشروع" : "Project-Based",
     points:
       lang === "ar"
         ? [
@@ -150,6 +149,7 @@ export const getExperiences = (lang) => [
     icon: tabsera,
     iconBg: "#383E56",
     date: "11/2024 - 11/2025",
+    website: "https://www.tabsera.com.ye/",
     points:
       lang === "ar"
         ? [
@@ -164,6 +164,42 @@ export const getExperiences = (lang) => [
 ];
 
 export const getProjects = (lang) => [
+  {
+    name:
+      lang === "ar"
+        ? "نظام إدارة المالية الشخصية (Hatheq)"
+        : "Personal Finance Management System (Hatheq)",
+    description:
+      lang === "ar"
+        ? "بنيت تطبيقًا لإدارة المالية الشخصية يدعم إدارة المحافظ متعددة العملات، ومعالجة المعاملات، وحسابات أسعار الصرف، والتخزين المؤقت، والمعالجة في الخلفية."
+        : "Built a personal finance application supporting multi-currency wallet management, transaction processing, exchange-rate calculations, caching, and background processing.",
+    tags: [
+      { name: "Multi-Currency", color: "blue-text-gradient" },
+      { name: "Transactions", color: "green-text-gradient" },
+      { name: "Exchange Rates", color: "pink-text-gradient" },
+      { name: "Caching", color: "blue-text-gradient" },
+      { name: "Background Jobs", color: "green-text-gradient" },
+    ],
+    source_code_link: "https://github.com/OND10/Hatheq",
+    live_link: "",
+  },
+  {
+    name: "NeoAuth.Core",
+    description:
+      lang === "ar"
+        ? "وحدة مصادقة وتفويض عالية الأداء ومخصصة للمؤسسات بـ .NET 8 ومعمارية Clean Architecture. تدعم الصلاحيات الهرمية (Hierarchical Claims)، وإدارة الأجهزة مع التحقق عبر OTP وحدود ديناميكية للأجهزة، والتحقق الديناميكي من المستندات عبر قواعد JSON، واستراتيجية مزدوجة للرموز (JWT وOpaque Tokens)، وتدفق M2M Client Credentials، ونمط Result، مع نشر مؤتمت عبر Docker Compose يضم SQL Server وOcelot API Gateway."
+        : "A high-performance, enterprise-grade Authentication and Authorization module for .NET 8 built with Clean Architecture. Features hierarchical claims and permissions, device management with OTP verification and dynamic device limits, dynamic JSON-based document validation, a dual JWT and opaque token strategy, M2M Client Credentials, the Result pattern, and Docker Compose orchestration with SQL Server and an Ocelot API Gateway.",
+    tags: [
+      { name: ".NET 8", color: "blue-text-gradient" },
+      { name: "Clean Architecture", color: "green-text-gradient" },
+      { name: "OAuth2/OIDC", color: "pink-text-gradient" },
+      { name: "JWT", color: "blue-text-gradient" },
+      { name: "Ocelot Gateway", color: "green-text-gradient" },
+      { name: "Docker", color: "pink-text-gradient" },
+    ],
+    source_code_link: "https://github.com/OND10/NeoAuth.Core",
+    live_link: "",
+  },
   {
     name: lang === "ar" ? "منصة التجارة الإلكترونية" : "E-commerce Platform",
     description:

@@ -1,5 +1,6 @@
 import PropTypes from "prop-types";
 import { motion } from "framer-motion";
+import { FaExternalLinkAlt } from "react-icons/fa";
 import { styles } from "../styles";
 import { getExperiences } from "../constants";
 import { SectionWrapper } from "../hoc";
@@ -40,12 +41,25 @@ const ExperienceCard = ({ experience, index, isArabic }) => (
         >
           {experience.title}
         </motion.h3>
-        <motion.p
-          whileHover={{ scale: 1.05 }}
-          className="text-sm ond-gradient font-medium"
-        >
-          {experience.company_name}
-        </motion.p>
+        {experience.website ? (
+          <motion.a
+            href={experience.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.05 }}
+            className="inline-flex items-center gap-1.5 text-sm ond-gradient font-medium hover:underline"
+          >
+            {experience.company_name}
+            <FaExternalLinkAlt className="w-3 h-3 shrink-0" />
+          </motion.a>
+        ) : (
+          <motion.p
+            whileHover={{ scale: 1.05 }}
+            className="text-sm ond-gradient font-medium"
+          >
+            {experience.company_name}
+          </motion.p>
+        )}
         <motion.p
           whileHover={{ scale: 1.05 }}
           className="text-xs text-text-muted mt-1"
@@ -82,7 +96,8 @@ ExperienceCard.propTypes = {
     icon: PropTypes.string.isRequired,
     company_name: PropTypes.string.isRequired,
     title: PropTypes.string.isRequired,
-    date: PropTypes.string.isRequired,
+    date: PropTypes.string,
+    website: PropTypes.string,
     points: PropTypes.arrayOf(PropTypes.string).isRequired,
   }).isRequired,
   index: PropTypes.number.isRequired,
