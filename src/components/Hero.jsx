@@ -6,7 +6,7 @@ import {
   ChatBubbleLeftRightIcon,
 } from "@heroicons/react/24/solid";
 import myPhoto from "../assets/ond_profile.jpg";
-import CV from "../public/Osama Nashwan Wazea Dammag - Resume.pdf";
+import CV from "../public/Osama_Dammag_Software_Engineer_CV.pdf";
 
 const Hero = () => {
   const { i18n } = useTranslation();
