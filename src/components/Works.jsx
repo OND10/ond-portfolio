@@ -22,7 +22,10 @@ const ProjectCard = ({
 
   return (
     <motion.div
-      variants={fadeIn("up", "spring", index * 0.5, 0.75)}
+      variants={fadeIn("up", "spring", index * 0.2, 0.6)}
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, amount: 0.15 }}
       whileHover={{ y: -10 }}
       className="w-full h-full"
     >
